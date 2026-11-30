@@ -1,0 +1,76 @@
+{
+  "name": "星海水槽 レベルヘアピン",
+  "author": "L1ZeroX",
+  "id": "com.l1zerox.starseaaquarium",
+  "url": "https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/index.json",
+  "packages": {
+    "com.l1zerox.starsea-level-hairpin": {
+      "versions": {
+        "1.0.0": {
+          "name": "com.l1zerox.starsea-level-hairpin",
+          "displayName": "星海水槽 レベルヘアピン",
+          "version": "1.0.0",
+          "unity": "2022.3",
+          "description": "星海水槽で同期した最高プレイヤーレベルに合わせ、装飾が育つアバター用ヘアピン。",
+          "author": {
+            "name": "リゼ 리제"
+          },
+          "vpmDependencies": {
+            "com.vrchat.avatars": ">=3.10.0 <4.0.0",
+            "nadena.dev.modular-avatar": ">=1.13.0 <2.0.0-a"
+          },
+          "url": "https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/hairpin/com.l1zerox.starsea-level-hairpin-1.0.0.zip",
+          "zipSHA256": "948E82227F9D0EC8B2197EAE8532DFD8220D9F1ACDA6C916956B2140049E8E2D"
+        },
+        "1.0.1": {
+          "name": "com.l1zerox.starsea-level-hairpin",
+          "displayName": "星海水槽 レベルヘアピン",
+          "version": "1.0.1",
+          "unity": "2022.3",
+          "description": "星海水槽で同期した最高プレイヤーレベルに合わせ、装飾が育つアバター用ヘアピン。",
+          "author": {
+            "name": "リゼ 리제"
+          },
+          "vpmDependencies": {
+            "com.vrchat.avatars": ">=3.10.0 <4.0.0",
+            "nadena.dev.modular-avatar": ">=1.13.0 <2.0.0-a"
+          },
+          "url": "https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/hairpin/com.l1zerox.starsea-level-hairpin-1.0.1.zip",
+          "zipSHA256": "7CC914B7F6DC17F70024A168FC0A0ACD86A7C7FC4B282252436C68DFB902DDED"
+        },
+        "1.0.2": {
+          "name": "com.l1zerox.starsea-level-hairpin",
+          "displayName": "星海水槽 レベルヘアピン",
+          "version": "1.0.2",
+          "unity": "2022.3",
+          "description": "星海水槽で同期した最高プレイヤーレベルに合わせ、装飾が育つアバター用ヘアピン。",
+          "author": {
+            "name": "リゼ 리제"
+          },
+          "vpmDependencies": {
+            "com.vrchat.avatars": ">=3.10.0 <4.0.0",
+            "nadena.dev.modular-avatar": ">=1.13.0 <2.0.0-a"
+          },
+          "url": "https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/hairpin/com.l1zerox.starsea-level-hairpin-1.0.2.zip",
+          "zipSHA256": "45D30299A22ADB235BD56D05C99791037B9680DE9D0C14793BB5E8AB13FEDE9B"
+        },
+        "1.0.3": {
+          "name": "com.l1zerox.starsea-level-hairpin",
+          "displayName": "星海水槽 レベルヘアピン",
+          "version": "1.0.3",
+          "unity": "2022.3",
+          "description": "星海水槽で同期した最高プレイヤーレベルに合わせ、装飾が育つアバター用ヘアピン。",
+          "author": {
+            "name": "リゼ 리제"
+          },
+          "vpmDependencies": {
+            "com.vrchat.avatars": ">=3.10.0 <4.0.0",
+            "nadena.dev.modular-avatar": ">=1.13.0 <2.0.0-a"
+          },
+          "url": "https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/hairpin/com.l1zerox.starsea-level-hairpin-1.0.3.zip",
+          "zipSHA256": "1cbebe013c1eb5729f51e9fb59967aa335817349ee06b5f92aa8fcbcb5476a41"
+        }
+      }
+    }
+  }
+}

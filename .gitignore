@@ -1,0 +1,11 @@
+*
+!/.gitignore
+!/README.md
+!/index.json
+!/hairpin/
+!/hairpin/README.md
+!/hairpin/com.l1zerox.starsea-level-hairpin-*.zip
+!/seaside/
+!/seaside/README.md
+!/seaside/StarSea-Seaside.apk
+!/seaside/StarSea-PC-Android.zip
