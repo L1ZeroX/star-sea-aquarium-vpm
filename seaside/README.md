@@ -4,8 +4,10 @@
 
 | 端末 | ダウンロード |
 | --- | --- |
-| Android 8.0以降 | [星海の浜辺 1.8.4 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
-| Windows | [PC同期ツール 1.8.4・APK 1.8.4・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+| Android 8.0以降 | [星海の浜辺 1.8.6 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
+| Windows | [PC同期ツール 1.8.6・APK 1.8.6・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+
+1.8.6では魚31種と水槽12種を画像で選べます。画像はAPKに同梱しています。購入や装備の結果を待つ間は更新を短い間隔で確認します。AndroidとWindows同期ツールを一緒に更新してください。
 
 APK 1.8.4では、XPとコインが10万以上になるとM単位で表示されます（13万 → 0.13M）。
 
@@ -25,7 +27,7 @@ APK 1.8.3では、プレイヤーLv.200〜1000の文字に水槽と同じドッ�
 2. Ploom RooMの水槽で「引き継ぎ → スマホアプリ → スマホで操作」を開きます。URL欄を空のまま「自動再接続を開始」を一度押します。VRChatの「Allow Untrusted URLs（信頼されていないURLを許可）」を有効にしてください。
 3. PCでワールドと同期ツールを開いておくと、スマホの「操作」タブからえさやり、泳ぐ魚の入れ替え、探索隊の派遣・帰還報酬、ログイン報酬の受け取りができます。「まとめて受け取る」は受け取れる探索・ログイン・実績報酬を確認します。
 
-「操作 → ショップ → ショップに接続」で水槽の在庫を取得します。ゲームと同じ魚の絵から選び、値段と残高を確認して購入できます。ステージ・水槽・飾りの変更、えさ・備蓄の強化、エンチャント、魚のLv上限解放にも対応しています。
+「操作 → ショップ」を開くと在庫を取得します。魚と水槽本体を画像で選び、値段と残高を確認して購入できます。ステージ・水槽・飾りの変更、えさ・備蓄の強化、エンチャント、魚のLv上限解放にも対応しています。
 
 「お魚」で魚のカードをタップすると、必要な貝殻と星砂を確認してレベル上限を解放できます。泳いでいる魚からは交代する控えの魚を、控えの魚からは泳がせる枠を選び、確定してください。
 
