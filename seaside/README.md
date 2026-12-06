@@ -4,8 +4,10 @@
 
 | 端末 | ダウンロード |
 | --- | --- |
-| Android 8.0以降 | [星海の浜辺 1.9.0 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
-| Windows | [PC同期ツール 1.9.0・APK 1.9.0・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+| Android 8.0以降 | [星海の浜辺 1.9.1 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
+| Windows | [PC同期ツール 1.9.0・APK 1.9.1・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+
+Android 1.9.1では、連携後は最初の水槽記録が届く前でも「操作」を開けます。画面には現在の受信状況と、水槽でスマホ操作を開始する手順が表示されます。PCの連携コードを記録の入力欄に貼り付けた場合も連携確認が開きます。
 
 1.9.0からPCとAndroidの両方でGitHubの更新を確認できます。PCは「ツールを更新」、Androidは「読み込み → アプリの更新」から更新してください。差分が使える場合は差分のみを取得し、それ以外は完全版を取得します。PCのAPKダウンロードQRは最新版に直接つながります。
 
