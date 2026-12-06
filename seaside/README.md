@@ -4,8 +4,12 @@
 
 | 端末 | ダウンロード |
 | --- | --- |
-| Android 8.0以降 | [星海の浜辺 1.8.6 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
-| Windows | [PC同期ツール 1.8.6・APK 1.8.6・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+| Android 8.0以降 | [星海の浜辺 1.9.0 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
+| Windows | [PC同期ツール 1.9.0・APK 1.9.0・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+
+1.9.0からPCとAndroidの両方でGitHubの更新を確認できます。PCは「ツールを更新」、Androidは「読み込み → アプリの更新」から更新してください。差分が使える場合は差分のみを取得し、それ以外は完全版を取得します。PCのAPKダウンロードQRは最新版に直接つながります。
+
+1.8.6以前をお使いの場合は、初回だけ上のリンクから手動で上書き更新してください。
 
 1.8.6では魚31種と水槽12種を画像で選べます。画像はAPKに同梱しています。購入や装備の結果を待つ間は更新を短い間隔で確認します。AndroidとWindows同期ツールを一緒に更新してください。
 

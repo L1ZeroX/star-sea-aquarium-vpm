@@ -9,3 +9,7 @@
 !/seaside/README.md
 !/seaside/StarSea-Seaside.apk
 !/seaside/StarSea-PC-Android.zip
+!/seaside/StarSea-Sync.exe
+!/seaside/updates/
+!/seaside/updates/latest.json
+!/seaside/updates/*.delta
