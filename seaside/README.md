@@ -4,8 +4,10 @@
 
 | 端末 | ダウンロード |
 | --- | --- |
-| Android 8.0以降 | [星海の浜辺 1.16.0 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
-| Windows | [PC同期ツール 1.12.3・APK 1.16.0・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+| Android 8.0以降 | [星海の浜辺 1.16.1 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
+| Windows | [PC同期ツール 1.12.3・APK 1.16.1・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+
+Android 1.16.1でショップの売り場を「魚・育成・水槽」の3つに整理しました。各メニューは前に選んだ売り場を覚えます。水槽の下の3枠からは、対象を確認して80 Cでエンチャントを付与・変更できます。
 
 Android 1.16.0では、ショップの10種類の売り場を絵付きボタンで直接選べます。水槽下の3枠から魚を選ぶと、対象と費用を確認して80 Cでランダムなエンチャントを付与・変更できます。
 
