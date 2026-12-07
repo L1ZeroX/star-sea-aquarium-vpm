@@ -4,8 +4,10 @@
 
 | 端末 | ダウンロード |
 | --- | --- |
-| Android 8.0以降 | [星海の浜辺 1.12.0 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
-| Windows | [PC同期ツール 1.11.0・APK 1.12.0・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+| Android 8.0以降 | [星海の浜辺 1.13.0 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
+| Windows | [PC同期ツール 1.12.0・APK 1.13.0・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+
+転生1回で外出モードを使えます。水槽の「引き継ぎ → スマホ連携 → 外出する」で出発し、Android側の「操作」で育成を引き受けたあとはPCを閉じても遊べます。帰宅時はアプリの「水槽に返す」で出発した水槽に戻してください。Ploom RooMの連携済みPCでは出発・帰宅時にツールが転送を手伝います。他の設置先では出発コードと帰宅コードを使えます。トップ画面では選んだ魚が2Dで泳ぎます。
 
 星海の浜辺 Android 1.12.0 と水槽 v1.32.0 で、星砂1個を貝殻2個に交換できます。水槽本体の外観を拡大表示できます。
 
