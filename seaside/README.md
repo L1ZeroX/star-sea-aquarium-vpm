@@ -5,7 +5,9 @@
 | 端末 | ダウンロード |
 | --- | --- |
 | Android 8.0以降 | [星海の浜辺 1.13.1 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
-| Windows | [PC同期ツール 1.12.1・APK 1.13.1・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+| Windows | [PC同期ツール 1.12.2・APK 1.13.1・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+
+Windows版1.12.2から、起動時と起動中30分ごとにPCツールの新版を確認し、「今すぐ更新」「あとで」を選べます。旧版からは「アプリと更新」で更新してください。
 
 Android 1.13.1では「水槽に返す」の確認ボタンを修正しました。「水槽に送る」を押すと外出記録を保存し、帰宅が完了するまで同じ記録を再送できます。
 
