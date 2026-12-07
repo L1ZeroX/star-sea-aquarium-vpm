@@ -4,8 +4,10 @@
 
 | 端末 | ダウンロード |
 | --- | --- |
-| Android 8.0以降 | [星海の浜辺 1.13.1 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
-| Windows | [PC同期ツール 1.12.2・APK 1.13.1・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+| Android 8.0以降 | [星海の浜辺 1.14.0 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
+| Windows | [PC同期ツール 1.12.3・APK 1.14.0・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+
+Android 1.14.0は水槽タブに魚・ショップ・探索隊・入れ替えを集約。記録の右に現在のモードを表示し、操作タブから外出・帰宅できます。新しいAPKがあると更新ボタン付きのお知らせが開きます。PC同期ツール1.12.3ではAndroid版の入手ボタンからダウンロードQRを表示します。
 
 Windows版1.12.2から、起動時と起動中30分ごとにPCツールの新版を確認し、「今すぐ更新」「あとで」を選べます。旧版からは「アプリと更新」で更新してください。
 
