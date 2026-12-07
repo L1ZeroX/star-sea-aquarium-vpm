@@ -4,8 +4,10 @@
 
 | 端末 | ダウンロード |
 | --- | --- |
-| Android 8.0以降 | [星海の浜辺 1.11.0 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
-| Windows | [PC同期ツール 1.11.0・APK 1.11.0・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+| Android 8.0以降 | [星海の浜辺 1.12.0 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
+| Windows | [PC同期ツール 1.11.0・APK 1.12.0・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+
+星海の浜辺 Android 1.12.0 と水槽 v1.32.0 で、星砂1個を貝殻2個に交換できます。水槽本体の外観を拡大表示できます。
 
 1.11.0では、Windowsツールをコンパクトにし、スマホの記録閲覧と操作の連携を1枚のQRにまとめました。すでに連携済みの方はそのまま上書き更新できます。
 
@@ -27,7 +29,7 @@ APK 1.8.3では、プレイヤーLv.200〜1000の文字に水槽と同じドッ�
 
 1. Windowsで `StarSea-Sync.exe` を開き、「スマホと連携」から連携QRを表示します。
 2. AndroidでそのQRを1回読み取り、「連携する」を押します。記録の閲覧と水槽の操作に同じ連携を使います。
-3. PC版VRChatでPloom RooMの水槽を開き、「引き継ぎ → スマホアプリ → 閲覧・操作を連携」を押します。すでに閲覧を利用している方は「操作も連携する」を選びます。遠隔操作にはVRChatの「信頼されていないURLを許可」が必要です。
+3. PC版VRChatでPloom RooMの水槽を開き、「引き継ぎ → スマホ連携 → 閲覧・操作を連携」を押します。すでに閲覧を利用している方は「操作も連携する」を選びます。遠隔操作にはVRChatの「信頼されていないURLを許可」が必要です。
 4. 同期ツールを起動したままにすると、新しい記録がスマホに届きます。外出先からの操作には、自宅のPCでワールドも開いておいてください。
 
 連携の停止は水槽から、ペアリング解除はWindowsツールからできます。連携QRは自分のスマホでのみ読み取ってください。アプリ本体を入手する公開リンクは上のダウンロード欄にあります。
