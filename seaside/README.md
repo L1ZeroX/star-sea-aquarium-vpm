@@ -4,8 +4,10 @@
 
 | 端末 | ダウンロード |
 | --- | --- |
-| Android 8.0以降 | [星海の浜辺 1.16.3 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
-| Windows | [PC同期ツール 1.12.4・APK 1.16.3・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+| Android 8.0以降 | [星海の浜辺 2.0.0 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
+| Windows | [PC同期ツール 1.12.4・APK 2.0.0・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+
+星海水槽とAndroidアプリ「星海の浜辺」をv2.0.0に更新しました。筐体のQRから最新版を入手できます。アプリは外出中の操作を先頭に表示し、泳いでいる魚の頭上に成長ゲージを追加。ショップの「魚の上限解放」では水槽の魚を枠順に強調表示します。
 
 Windows版 1.12.4では、初回起動時に自動起動か手動起動を選べます。選択は「アプリと更新 → Windowsサインイン時の起動設定」から変更できます。
 
