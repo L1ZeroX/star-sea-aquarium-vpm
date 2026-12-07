@@ -4,8 +4,10 @@
 
 | 端末 | ダウンロード |
 | --- | --- |
-| Android 8.0以降 | [星海の浜辺 1.9.1 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
-| Windows | [PC同期ツール 1.9.0・APK 1.9.1・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+| Android 8.0以降 | [星海の浜辺 1.10.0 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
+| Windows | [PC同期ツール 1.10.0・APK 1.10.0・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+
+1.10.0では、転生に対応した水槽から記録を受信すると、Androidの「★ 転生」で現在と次の周回のXP・コイン倍率、星砂・貝殻の獲得倍率、給餌間隔を確認できます。転生直後のLv.1から利用できます。PC同期ツールとAndroidアプリの両方を更新してください。
 
 Android 1.9.1では、連携後は最初の水槽記録が届く前でも「操作」を開けます。画面には現在の受信状況と、水槽でスマホ操作を開始する手順が表示されます。PCの連携コードを記録の入力欄に貼り付けた場合も連携確認が開きます。
 
