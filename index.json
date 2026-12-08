@@ -149,6 +149,22 @@
           },
           "url": "https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/hairpin/com.l1zerox.starsea-level-hairpin-1.2.2.zip",
           "zipSHA256": "8D35ACF6F4D8B9BF8382045180136DDEB00857245ABFCEC8D2495B348C59E7BE"
+        },
+        "1.2.3": {
+          "name": "com.l1zerox.starsea-level-hairpin",
+          "displayName": "星海水槽 レベルヘアピン",
+          "version": "1.2.3",
+          "unity": "2022.3",
+          "description": "星海水槽の転生回数と、その周回のプレイヤーLvに連動するアバター用ヘアピン。",
+          "author": {
+            "name": "リゼ 리제"
+          },
+          "vpmDependencies": {
+            "com.vrchat.avatars": ">=3.10.0 <4.0.0",
+            "nadena.dev.modular-avatar": ">=1.13.0 <2.0.0-a"
+          },
+          "url": "https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/hairpin/com.l1zerox.starsea-level-hairpin-1.2.3.zip",
+          "zipSHA256": "BF3F7E03C998D478A6332BC0CBAB5B19611600A1FB03DE53A8C00438A2A82400"
         }
       }
     }
