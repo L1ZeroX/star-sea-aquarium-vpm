@@ -4,8 +4,10 @@
 
 | 端末 | ダウンロード |
 | --- | --- |
-| Android 8.0以降 | [星海の浜辺 2.0.4 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
-| Windows | [PC同期ツール 1.12.4・APK 2.0.4・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+| Android 8.0以降 | [星海の浜辺 2.0.5 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
+| Windows | [PC同期ツール 1.12.4・APK 2.0.5・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+
+Android 2.0.5では、魚・ショップの商品・探索先などの一覧を横一列に表示します。左右にスワイプで選べます。
 
 Android 2.0.4では、水槽の記録画面にある探索隊で報酬を受け取れます。受け取ったあとは、前回と同じ行き先・編成で再出撃できます。
 
