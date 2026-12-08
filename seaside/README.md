@@ -4,8 +4,10 @@
 
 | 端末 | ダウンロード |
 | --- | --- |
-| Android 8.0以降 | [星海の浜辺 2.0.3 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
-| Windows | [PC同期ツール 1.12.4・APK 2.0.3・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+| Android 8.0以降 | [星海の浜辺 2.0.4 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
+| Windows | [PC同期ツール 1.12.4・APK 2.0.4・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+
+Android 2.0.4では、水槽の記録画面にある探索隊で報酬を受け取れます。受け取ったあとは、前回と同じ行き先・編成で再出撃できます。
 
 Android 2.0.3では記録画面のミニ水槽を低くし、えさやりタイマーと1分ごとの育成バーを追加しました。外出モードでは転生や潮時計、自動給餌の時刻を反映します。
 
