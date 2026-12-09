@@ -4,8 +4,10 @@
 
 | 端末 | ダウンロード |
 | --- | --- |
-| Android 8.0以降 | [星海の浜辺 2.0.9 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
-| Windows | [PC同期ツール 1.12.5・APK 2.0.9・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+| Android 8.0以降 | [星海の浜辺 2.0.10 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
+| Windows | [PC同期ツール 1.12.5・APK 2.0.10・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+
+Android 2.0.10では「水槽 → 記録」にログインカレンダーを追加しました。各日をタップすると報酬を確認できます。7日目を受け取ると、次の日本時間0時から1日目が始まります。
 
 Android 2.0.9では、水槽カラーのすりガラス（Lens）が初期表示です。以前の見た目に戻すには「読み込み → 表示設定 → 従来のUI」を選んでください。選択はアプリを閉じたあとも保持されます。
 
