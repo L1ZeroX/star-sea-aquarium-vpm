@@ -4,10 +4,12 @@
 
 | 端末 | ダウンロード |
 | --- | --- |
-| Android 8.0以降 | [星海の浜辺 2.1.2 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
-| Windows | [PC同期ツール 1.13.1・APK 2.1.2・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+| Android 8.0以降 | [星海の浜辺 2.1.3 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
+| Windows | [PC同期ツール 1.13.1・APK 2.1.3・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
 
-Android 2.1.2は魚ごとの転生表示、もよう替えのカテゴリ選択、放置収入の1分表示に対応しています。
+Android 2.1.3では、放置収入バーがステージごとのXP・コイン獲得周期で進みます。水草の小川は60秒、天河の竜宮は7秒です。表示の修正による獲得量の変更はありません。
+
+Android 2.1.2は魚ごとの転生表示ともよう替えのカテゴリ選択に対応しています。
 
 Android 2.1.1とPC同期ツール1.13.1は、水槽本体v2.2.1のイベント景色選択に対応しています。「ショップ → 水槽 → もよう替え」から、獲得した冬景色と元のステージの景色を切り替えられます。
 
