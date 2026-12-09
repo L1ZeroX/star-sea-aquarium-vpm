@@ -4,8 +4,10 @@
 
 | 端末 | ダウンロード |
 | --- | --- |
-| Android 8.0以降 | [星海の浜辺 2.0.10 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
-| Windows | [PC同期ツール 1.12.5・APK 2.0.10・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+| Android 8.0以降 | [星海の浜辺 2.1.0 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
+| Windows | [PC同期ツール 1.13.0・APK 2.1.0・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+
+Android 2.1.0は「星降る氷灯祭」に対応しました。12月10日〜23日（日本時間）に異なる7日間えさをあげると全灯達成です。対応する水槽から出発すれば外出モードの自動給餌もカウントします。Lv.75の魚の詳細では転生条件と待機理由を確認できます。
 
 Android 2.0.10では「水槽 → 記録」にログインカレンダーを追加しました。各日をタップすると報酬を確認できます。7日目を受け取ると、次の日本時間0時から1日目が始まります。
 
