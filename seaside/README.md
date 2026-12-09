@@ -4,8 +4,10 @@
 
 | 端末 | ダウンロード |
 | --- | --- |
-| Android 8.0以降 | [星海の浜辺 2.0.5 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
-| Windows | [PC同期ツール 1.12.4・APK 2.0.5・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+| Android 8.0以降 | [星海の浜辺 2.0.6 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
+| Windows | [PC同期ツール 1.12.4・APK 2.0.6・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+
+Android 2.0.6では、ホームで閲覧のみ・操作可能・スマホで育成中・帰宅データの受け取り待ちを確認できます。記録時刻を表示し、帰宅データの再送と帰宅コードのコピーもホームにまとめました。
 
 Android 2.0.5では、魚・ショップの商品・探索先などの一覧を横一列に表示します。左右にスワイプで選べます。
 
