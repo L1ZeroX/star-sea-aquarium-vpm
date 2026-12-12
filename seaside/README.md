@@ -4,8 +4,14 @@
 
 | 端末 | ダウンロード |
 | --- | --- |
-| Android 8.0以降 | [星海の浜辺 2.2.0 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
-| Windows | [PC同期ツール 1.14.0・APK 2.2.0・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+| Android 8.0以降 | [星海の浜辺 2.2.1 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
+| Windows | [PC同期ツール 1.14.0・APK 2.2.1・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+
+### Android 2.2.1　お魚一覧とショップ
+
+「お魚」のカードを小さくし、泳いでいる魚と控えの魚をそれぞれ基礎能力の高い順に並べました。水槽の枠番号や配置は変わりません。「一覧表示」では、魚の名前やレベルを1匹ずつ横長の行で確認できます。
+
+「お魚」と「ショップ → 魚を迎える」の絞り込み・並べ順は、すりガラスと従来のUIの両方で水槽の色に合わせたメニューから選べます。
 
 ### 2027年の季節イベント
 
