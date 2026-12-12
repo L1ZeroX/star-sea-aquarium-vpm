@@ -4,8 +4,18 @@
 
 | 端末 | ダウンロード |
 | --- | --- |
-| Android 8.0以降 | [星海の浜辺 2.1.11 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
-| Windows | [PC同期ツール 1.13.1・APK 2.1.11・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+| Android 8.0以降 | [星海の浜辺 2.2.0 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
+| Windows | [PC同期ツール 1.14.0・APK 2.2.0・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+
+### 2027年の季節イベント
+
+Android 2.2.0 と PC同期ツール 1.14.0 では、水槽 v2.3.0 の「季節のイベント」に対応しました。アプリの「水槽 → 記録」から月を選び、進行状況や獲得した魚・本体・景色を確認できます。
+
+初回は1月1日〜14日（日本時間）の「初日の出と七福くじ」です。開催中は1日1回のえさやりで進み、3日で日の出錦鯉、7日で限定水槽「朱金の鳥居」と景色を獲得できます。自動給餌と外出モードにも対応します。限定魚は普段の3匹とは別に泳ぎます。
+
+旧版の水槽から外出中の場合は、一度記録を水槽に返してから、更新後の水槽で外出モードを開始してください。
+
+### 以前の更新
 
 Android 2.1.11では、冬限定水槽のボタンやパネルの上辺にドットの雪が積もります。
 
