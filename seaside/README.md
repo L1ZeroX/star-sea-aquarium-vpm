@@ -4,8 +4,12 @@
 
 | 端末 | ダウンロード |
 | --- | --- |
-| Android 8.0以降 | [星海の浜辺 2.2.1 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
-| Windows | [PC同期ツール 1.14.0・APK 2.2.1・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+| Android 8.0以降 | [星海の浜辺 2.2.2 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
+| Windows | [PC同期ツール 1.14.0・APK 2.2.2・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+
+### Android 2.2.2　スマホから外出モードを開始
+
+転生1回以上で、通常モードの「操作」→「外出モードを開始」から出発できます。水槽 v2.3.1 以降でスマホ操作を有効にし、VRChatとPC同期ツールを起動しておいてください。出発データを受け取り、スマホに「外出モード」と表示されるまでPCは閉じずにお待ちください。
 
 ### Android 2.2.1　お魚一覧とショップ
 
@@ -75,7 +79,7 @@ Windows版1.12.2から、起動時と起動中30分ごとにPCツールの新版
 
 Android 1.13.1では「水槽に返す」の確認ボタンを修正しました。「水槽に送る」を押すと外出記録を保存し、帰宅が完了するまで同じ記録を再送できます。
 
-転生1回で外出モードを使えます。水槽の「引き継ぎ → スマホ連携 → 外出する」で出発し、Android側の「操作」で育成を引き受けたあとはPCを閉じても遊べます。帰宅時はアプリの「水槽に返す」で出発した水槽に戻してください。Ploom RooMの連携済みPCでは出発・帰宅時にツールが転送を手伝います。他の設置先では出発コードと帰宅コードを使えます。トップ画面では選んだ魚が2Dで泳ぎます。
+転生1回で外出モードを使えます。手動の場合は水槽の「引き継ぎ → スマホ連携 → 外出する」で出発し、Android側の「操作」で育成を引き受けたあとはPCを閉じても遊べます。帰宅時はアプリの「水槽に返す」で出発した水槽に戻してください。Ploom RooMの連携済みPCでは出発・帰宅時にツールが転送を手伝います。他の設置先では出発コードと帰宅コードを使えます。トップ画面では選んだ魚が2Dで泳ぎます。
 
 星海の浜辺 Android 1.12.0 と水槽 v1.32.0 で、星砂1個を貝殻2個に交換できます。水槽本体の外観を拡大表示できます。
 
