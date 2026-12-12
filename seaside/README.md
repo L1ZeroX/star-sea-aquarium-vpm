@@ -4,8 +4,12 @@
 
 | 端末 | ダウンロード |
 | --- | --- |
-| Android 8.0以降 | [星海の浜辺 2.2.2 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
-| Windows | [PC同期ツール 1.14.0・APK 2.2.2・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+| Android 8.0以降 | [星海の浜辺 2.2.3 APK](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-Seaside.apk) |
+| Windows | [PC同期ツール 1.14.0・APK 2.2.3・使い方（ZIP）](https://raw.githubusercontent.com/L1ZeroX/star-sea-aquarium-vpm/main/seaside/StarSea-PC-Android.zip) |
+
+### Android 2.2.3　受信箱とイベント予告
+
+「水槽の記録」横の「受信箱」で運営からのお知らせを確認できます。ギフトの受け取りには、通常モードで星海水槽 v2.3.2以降とスマホ操作の連携が必要です。外出中は本文を読めます。受取期限と所持上限にご注意ください。イベント予告は開催7日前から表示します。
 
 ### Android 2.2.2　スマホから外出モードを開始
 
